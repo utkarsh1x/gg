@@ -23,7 +23,7 @@ const MainContent = () => {
 export default function App() {
   return (
     <PlannerProvider>
-      <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col transition-colors duration-200">
+      <div className="min-h-screen bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 flex flex-col transition-colors duration-200">
         <Header />
         <div className="flex-1 flex flex-col md:flex-row">
           <Sidebar />
